@@ -4,16 +4,6 @@ Final version, 11-16-2026
 
 Notebook:  Integrated_ring_solid_experiment_11-16-2026_final.ipynb
 
-WHAT IS NEW IN THIS VERSION
----------------------------
-  - Channels C + D by default (best accuracy on both datasets).
-  - 16 worker processes instead of 24 threads.
-  - Faster ring detection: the slow full-image steps now work only on the
-    pixels that matter. Rings, labels and accuracy are identical to the
-    previous version with the same channels.
-  - Optional onset backtracking for new solids (off by default, see below).
-
-
 REQUIREMENTS
 ------------
 Python 3 with: numpy, scipy, pandas, scikit-image, tifffile, pillow,
@@ -128,8 +118,4 @@ KEY SETTINGS (Config cell)
      HOMOGENEITY_THRESHOLD       GLCM value below which a frame is liquid (0.80)
      
      FRAME_START, FRAME_END      restrict the run to a frame range (None = all)
-   
-The diffuse sampling band and the halo exclusion band are not preset; both
-are derived from the liquid frames of each run.
 
-ONSET BACKTRACKING (optional, off by default)
