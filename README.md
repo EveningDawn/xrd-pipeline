@@ -85,7 +85,7 @@ CALIBRATION_CENTER in each branch of the Config cell:
      Validation dataset  given (761.88, 769.05)
    
 Set CALIBRATION_CENTER = None to calculate the center from the data
-(sharpness method, CENTER_SAMPLE_FRAMES = 40 frames). This adds a few minutes.
+(sharpness method, CENTER_SAMPLE_FRAMES = 40 frames). This adds a few seconds.
 
 
 OUTPUT (.txt)
@@ -108,8 +108,6 @@ EXPECTED RESULTS (channels CD, given center)
        
        Raw          99.98%     SUCCESS   55.0 s
    
-   * The original version (channels ACDE, 24 threads) took 136.2 s (96.63%) and 210.6 s (99.98%).
-
 
 KEY SETTINGS (Config cell)
 --------------------------
@@ -133,8 +131,5 @@ KEY SETTINGS (Config cell)
    
 The diffuse sampling band and the halo exclusion band are not preset; both
 are derived from the liquid frames of each run.
-
-Do not use channel A alone: it misses the spotty rings of solid 3 in the
-raw dataset (2.77% accuracy).
 
 ONSET BACKTRACKING (optional, off by default)
